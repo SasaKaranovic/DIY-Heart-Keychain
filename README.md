@@ -21,16 +21,31 @@ It is definitely one of those projects that don’t require too much time but yo
 [![Schematic](http://sasakaranovic.com/wp-content/uploads/2017/09/PCB-Front-and-Back-300x134.png)](http://sasakaranovic.com/wp-content/uploads/2017/09/PCB-Front-and-Back.png)
 
 
-## Find out more cool projects 
+<br/>
 
-Find more cool projects on my [website][1].
+## Join the community
 
-Also feel free to follow me on social media:
-[SasaKaranovic.com][2] - [YouTube][3] - [Facebook][4] - [Twitter][5] - [LinkedIn][6]
+[![Sasa Karanovic Forum](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_forum.png) Join us on Forum](https://sklnk.com/forum)
 
-  [1]: http://sasakaranovic.com/projects/diy-heart-keychain/
-  [2]: http://sasakaranovic.com/
-  [3]: http://sasakaranovic.com/youtube
-  [4]: http://sasakaranovic.com/facebook
-  [5]: http://sasakaranovic.com/twitter
-  [6]: http://sasakaranovic.com/linkedin
+[![Sasa Karanovic Discord Server](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_discord.png) Join us on Discord](https://sklnk.com/discord)
+
+<br/>
+
+## Where you can find more
+
+[![Sasa Karanovic Website](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_homepage.png) Home Page](https://sasakaranovic.com)
+
+[![Web Shop](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_shop.png) Web Shop](https://shop.sasakaranovic.com)
+
+[![Project Documentation](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_docs.png) Documentation](https://docs.sasakaranovic.com)
+
+[![Sasa Karanovic on YouTube](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_youtube.png) YouTube](https://youtube.com/@SasaKaranovic)
+
+[![Sasa Karanovic on GitHub](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_github.png) GitHub](https://sklnk.com/github)
+
+[![Sasa Karanovic on Instagram](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_instagram.png) Instagram](https://sklnk.com/instagram)
+
+[![Sasa Karanovic on X](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_twitter.png) X](https://sklnk.com/twitter)
+
+[![Support through GitHub Sponsorship](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_github.png) Support @ GitHub](https://sklnk.com/sponsor-github)
+
